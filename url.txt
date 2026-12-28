@@ -1,0 +1,3 @@
+https://www.w3.org/WAI/demos/bad/
+https://example.com
+https://www.wikipedia.org
